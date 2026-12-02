@@ -7,6 +7,10 @@ A web-based application for monitoring and managing simulated virtual machines a
 
 [Distributed Virtual Machine Management System](https://projects.jonathanbeals.dev/)
 
+## Self Graded Rubric
+
+https://github.com/JonathanBeals/OOP-Final-Project/blob/main/Self_Graded_rubric.pdf
+
 ## Team Members
 
 - Jonathan Beals
